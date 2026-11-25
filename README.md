@@ -94,7 +94,7 @@
         <img src="https://img.shields.io/badge/Live-funact.site-orange?style=flat-square" />
       </p>
       <p align="center">
-        <a href="https://www.funact.site" target="_blank"><b>🔗 Kunjungi Website</b></a>
+        <a href="https://www.funcart.site" target="_blank"><b>🔗 Kunjungi Website</b></a>
       </p>
     </td>
   </tr>
