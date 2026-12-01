@@ -91,7 +91,7 @@
       <p align="center">
         <img src="https://img.shields.io/badge/Web_App-0284c7?style=flat-square" />
         <img src="https://img.shields.io/badge/Booking_System-success?style=flat-square" />
-        <img src="https://img.shields.io/badge/Live-funact.site-orange?style=flat-square" />
+        <img src="https://img.shields.io/badge/Live-funcart.site-orange?style=flat-square" />
       </p>
       <p align="center">
         <a href="https://www.funcart.site" target="_blank"><b>🔗 Kunjungi Website</b></a>
